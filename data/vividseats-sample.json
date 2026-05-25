@@ -1,0 +1,7 @@
+[
+  {"sector": "Orchestra", "row": "A", "price": "$285.00"},
+  {"sector": "Orchestra", "row": "C", "price": "$245.50"},
+  {"sector": "Mezzanine", "row": "10", "price": "$175.00"},
+  {"sector": "Mezzanine", "row": "12", "price": "$165.00"},
+  {"sector": "Balcony", "row": "15", "price": "$95.00"}
+]
